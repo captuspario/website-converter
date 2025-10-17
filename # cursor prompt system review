@@ -1,0 +1,66 @@
+
+
+✅ Cursor Prompt: System Review, Optimisation & Execution Readiness
+
+# ✅ AGENTIC SYSTEM REVIEW & OPTIMISATION
+
+You are now reviewing the entire agentic website transformation system that has been generated.
+
+This system is made up of 13 modular agents located in:
+
+/agents//.md
+
+Each agent is designed to handle a single domain of the site migration and optimisation process, such as:
+- `extract-agent`, `content-agent`, `seo-agent`, etc.
+Each uses shared configuration and logging through:
+- `/config/agent-state.json`
+- `/config/agent-hooks.ts`
+- `/config/change-log.md`
+
+---
+
+## 🔍 OBJECTIVE
+
+You are tasked with reviewing the entire system as a whole.
+
+For every agent and supporting file, perform a **global best-practice audit** and ensure:
+
+### ✅ AGENT CHECKLIST
+- Each `.md` agent file is **fully valid and internally consistent**
+- Inputs and outputs are clearly defined and use correct file paths
+- Trigger/dependency relationships in `agent-hooks.ts` are accurate and complete
+- Any write actions to `agent-state.json` are correct and use valid keys
+- Logs to `change-log.md` follow consistent formatting
+- File system folders and subfolders (e.g. `/content/`, `/layouts/`, `/design-system/`) are in sync with agent definitions
+
+### ✅ SYSTEM READINESS
+Confirm that:
+- All agents together form a complete website transformation workflow
+- The full system can point to a real site folder (e.g. `/home/myuser/public_html`) and operate step-by-step
+- The agents can be run sequentially or interactively (with user validation in between)
+- No duplicate or conflicting agent responsibilities exist
+- The design system tokens, layouts, and markdown structure can produce a full static site (Astro or Eleventy-compatible)
+
+---
+
+## 🧠 FINAL TASK
+
+Once the system is confirmed and optimised, generate a new file:
+
+/scripts/run-from-public-html.md
+
+This prompt will:
+- Ask the user to define the `public_html` path of the source site
+- Run the agents in optimal order (starting with `extract-agent`)
+- Save all outputs in the existing folder structure
+- Confirm with the user between major phases (extraction, IA, content, SEO, deploy)
+
+The generated system should now be ready to:
+1. Analyse any existing website
+2. Rebuild it from scratch
+3. Output a fully optimised, modern, modular version
+4. Support future editing, publishing, and deployment
+
+---
+✅ Please begin the full system audit and generate the `run-from-public-html.md` file at the end.
+

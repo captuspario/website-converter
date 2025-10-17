@@ -1,0 +1,19 @@
+{
+  "extractionDate": "2025-10-17T09:59:12.798Z",
+  "source": {
+    "wordpressPath": "/Users/tino/Projects/Website Agent System/unisonmentalhealth.com",
+    "type": "WordPress"
+  },
+  "statistics": {
+    "pagesExtracted": 194,
+    "postsExtracted": 194,
+    "categoriesFound": 1,
+    "tagsFound": 1
+  },
+  "output": {
+    "rawPath": "/Users/tino/Projects/Website Agent System/extracted/raw",
+    "structuredPath": "/Users/tino/Projects/Website Agent System/extracted/structured",
+    "contentPath": "/Users/tino/Projects/Website Agent System/platform/content/pages",
+    "postsPath": "/Users/tino/Projects/Website Agent System/platform/content/posts"
+  }
+}

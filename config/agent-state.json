@@ -1,0 +1,68 @@
+{
+  "colors": {
+    "primary": "#2B6CB0",
+    "accent": "#F6AD55",
+    "neutral": "#F7FAFC",
+    "dark": "#1A202C"
+  },
+  "font": {
+    "primary": "Inter",
+    "secondary": "ui-sans-serif"
+  },
+  "tone": "warm professional",
+  "branding": {
+    "logoUrl": "/assets/logo.svg",
+    "voice": "supportive, clear",
+    "tagline": "Transform your digital presence"
+  },
+  "layout": {
+    "maxWidth": "1200px",
+    "spacing": "8px",
+    "borderRadius": "6px"
+  },
+  "seo": {
+    "defaultTitle": "Website Agent System",
+    "defaultDescription": "AI-powered website transformation platform",
+    "siteName": "Website Agent System"
+  },
+  "deploy": {
+    "last_deployment": "",
+    "deployment_count": 0,
+    "environments": {
+      "staging": {
+        "url": "staging.unisonmentalhealth.com",
+        "path": "/home/u549396201/domains/unisonmentalhealth.com/public_html/staging",
+        "host": "unisonmentalhealth.com",
+        "port": 21,
+        "protocol": "ftp"
+      },
+      "production": {
+        "url": "unisonmentalhealth.com",
+        "path": "/home/u549396201/domains/unisonmentalhealth.com/public_html",
+        "host": "unisonmentalhealth.com",
+        "port": 21,
+        "protocol": "ftp"
+      }
+    },
+    "deployment_status": "pending",
+    "build_hash": ""
+  },
+  "project": {
+    "name": "Unison Mental Health",
+    "type": "wordpress-mental-health-website",
+    "dataset": "offline",
+    "staging_url": "staging.unisonmentalhealth.com",
+    "wordpress_path": "../unisonmentalhealth.com",
+    "database_file": "u549396201_RRRvZ.unisonmentalhealth-com.20251014184721.sql"
+  },
+  "lastChange": "2025-10-15T14:03+1100",
+  "triggers": {
+    "design-system-agent": ["colors", "font", "layout"],
+    "content-agent": ["tone", "branding"],
+    "seo-agent": ["branding", "seo"],
+    "ux-research-agent": ["layout", "structure"],
+    "branding-agent": ["colors", "font", "branding"],
+    "marketing-agent": ["tone", "branding", "seo"],
+    "deploy-agent": ["project", "deploy"]
+  }
+}

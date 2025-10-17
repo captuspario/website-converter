@@ -1,0 +1,89 @@
+{
+  "name": "website-agent-system",
+  "version": "1.0.0",
+  "description": "AI-powered website transformation platform with modular agent system",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "extract": "node agents/extract-agent/index.js",
+    "design-system": "node agents/design-system-agent/index.js",
+    "content": "node agents/content-agent/index.js",
+    "seo": "node agents/seo-agent/index.js",
+    "deploy": "node agents/deploy-agent/index.js",
+    "deploy:staging": "node scripts/deploy-staging.js",
+    "deploy:production": "npm run deploy -- --env production",
+    "deploy:unison-staging": "node scripts/deploy-staging.js",
+    "content:update": "npm run content && npm run seo",
+    "design-system:build": "npm run design-system && npm run build",
+    "agents:sync": "node scripts/sync-agents.js",
+    "test": "vitest",
+    "test:e2e": "playwright test",
+    "lint": "eslint . --ext .js,.ts,.jsx,.tsx",
+    "lint:fix": "eslint . --ext .js,.ts,.jsx,.tsx --fix",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist .astro",
+    "setup": "node scripts/setup.js",
+    "unison:build": "npm run build",
+    "unison:deploy": "npm run build && npm run deploy:unison-staging",
+    "extract:local": "node scripts/extract-from-local.js",
+    "extract:wordpress": "node scripts/extract-wordpress.js",
+    "unison:extract": "node scripts/extract-wordpress.js",
+    "unison:full": "npm run extract:wordpress && npm run design-system && npm run content && npm run seo && npm run build && npm run deploy:staging"
+  },
+  "keywords": [
+    "website-transformation",
+    "ai-agents",
+    "static-site-generator",
+    "tailwind-css",
+    "markdown",
+    "seo",
+    "design-system"
+  ],
+  "author": "Website Agent System Team",
+  "license": "MIT",
+  "dependencies": {
+    "@astrojs/tailwind": "^5.0.0",
+    "@astrojs/markdown-remark": "^3.0.0",
+    "@astrojs/sitemap": "^3.0.0",
+    "astro": "^3.0.0",
+    "tailwindcss": "^3.3.0",
+    "@tailwindcss/typography": "^0.5.0",
+    "@tailwindcss/forms": "^0.5.0",
+    "@tailwindcss/aspect-ratio": "^0.4.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^5.0.0",
+    "sharp": "^0.32.0",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^0.34.0",
+    "@playwright/test": "^1.37.0",
+    "puppeteer": "^21.0.0",
+    "cheerio": "^1.0.0",
+    "node-html-parser": "^6.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/website-agent-system"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/website-agent-system/issues"
+  },
+  "homepage": "https://github.com/your-org/website-agent-system#readme"
+}

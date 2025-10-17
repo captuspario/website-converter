@@ -1,0 +1,52 @@
+{
+  "environments": {
+    "staging": {
+      "name": "Unison Mental Health - Staging",
+      "url": "staging.unisonmentalhealth.com",
+      "deployment_path": "/home/u549396201/domains/unisonmentalhealth.com/public_html/staging",
+      "host": "unisonmentalhealth.com",
+      "port": 21,
+      "protocol": "ftp",
+      "build_output": "./dist",
+      "backup_enabled": true,
+      "backup_path": "./backups/staging",
+      "validation": {
+        "check_urls": true,
+        "check_assets": true,
+        "check_sitemap": true,
+        "timeout": 30000
+      },
+      "notifications": {
+        "on_success": true,
+        "on_failure": true,
+        "channels": ["console", "file"]
+      }
+    },
+    "production": {
+      "name": "Unison Mental Health - Production",
+      "url": "unisonmentalhealth.com",
+      "deployment_path": "/home/u549396201/domains/unisonmentalhealth.com/public_html",
+      "host": "unisonmentalhealth.com",
+      "port": 21,
+      "protocol": "ftp",
+      "build_output": "./dist",
+      "backup_enabled": true,
+      "backup_path": "./backups/production",
+      "validation": {
+        "check_urls": true,
+        "check_assets": true,
+        "check_sitemap": true,
+        "timeout": 30000
+      },
+      "notifications": {
+        "on_success": true,
+        "on_failure": true,
+        "channels": ["console", "file"]
+      }
+    }
+  },
+  "default_environment": "staging",
+  "deployment_history_size": 50,
+  "rollback_enabled": true
+}
+

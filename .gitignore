@@ -1,0 +1,4 @@
+# Large source files (not needed in git)
+unisonmentalhealth.com/*.sql
+unisonmentalhealth.com/public_html/wp-content/ai1wm-backups/*.wpress
+unisonmentalhealth.com/public_html/wp-content/ai1wm-backups/
